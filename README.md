@@ -13,9 +13,7 @@ Explore the live Finance Risk Analytics dashboard published on Microsoft Power B
 - Loan Details
 
 *Note: Microsoft account authentication or appropriate report permissions may be required to access the dashboard.*
-
 ---
-
 ## Dashboard Preview
 
 ### 1. Executive Summary
