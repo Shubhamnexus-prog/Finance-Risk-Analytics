@@ -21,7 +21,6 @@ Explore the live Finance Risk Analytics dashboard published on Microsoft Power B
 <img src="Images/Finance Risk Analytics - Executive Summary.png" width="600">
 
 ---
-
 ### 2. Risk Analysis
 
 <img src="Images/Finance Risk Analytics - Risk Analysis.png" width="600">
@@ -41,7 +40,6 @@ A complete Finance Risk Analytics pipeline built from scratch — from raw quart
 **Key Finding:** Bad Loan Rate = 37.5% (Project reference benchmark: below 20%)
 
 ---
-
 ## Tech Stack
 
 | Tool | Usage |
